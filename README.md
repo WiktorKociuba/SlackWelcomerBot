@@ -1,0 +1,2 @@
+# Slack welcomer bot
+It's a simple slack bot for my personal channel that welcomes users, responds to boops and also can send you a picture of a blahaj with /blahaj! Check it out [here](https://hackclub.enterprise.slack.com/archives/C0D0CB601S5)
